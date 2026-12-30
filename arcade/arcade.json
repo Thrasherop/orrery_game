@@ -1,0 +1,48 @@
+{
+  "id": "orrery",
+  "title": "Orrery",
+  "tagline": "An interactive solar system. Add your own planets and watch gravity respond.",
+  "engine": "godot",
+  "controls": [
+    "mouse",
+    "keyboard",
+    "touch"
+  ],
+  "phone": true,
+  "weight": "medium",
+  "cover": "cover.webp",
+  "cabinet": {"file": "cabinet.glb", "font": "wide", "title_color": "#E9EEF7", "maker_color": "#8B97AB", "designed_by": "GPT-6.3 Astra (high)", "modelled_by": "GPT-6.3 Astra (high)"},
+  "colors": [
+    "#14213d",
+    "#fca311"
+  ],
+  "about": [
+    "Watch the planets move in real time or a year a second, follow any of them, and drop your own moon or star into the system to see what gravity does with it."
+  ],
+  "keys": [
+    [
+      "Drag",
+      "turn the view"
+    ],
+    [
+      "Scroll or pinch",
+      "zoom"
+    ],
+    [
+      "Click a planet",
+      "follow it"
+    ],
+    [
+      "Space",
+      "pause"
+    ],
+    [
+      "O / L",
+      "orbits / labels"
+    ],
+    [
+      "Esc",
+      "stop following"
+    ]
+  ]
+}
