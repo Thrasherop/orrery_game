@@ -56,6 +56,14 @@ The simulation layer is renderer-agnostic: `core/nbody.gd` integrates in
 double precision (PackedFloat64Array), and views only read per-frame
 `SimBody` state (display positions, trails, stats).
 
+## In the arcade
+
+`arcade/` is what [arcade.thrasherop.dev](https://arcade.thrasherop.dev) shows
+with the game: `arcade.json` (name, controls, a few words), `cover.webp`, and
+`cabinet.glb`, the table it stands in, with its design in `cabinet.md`. The
+image carries them next to the game, and the arcade takes them from there, so a
+change goes in here. `.gdignore` keeps Godot from importing the folder.
+
 ## Icons
 
 `icon.svg` is the master app icon (also the project icon, used for the web

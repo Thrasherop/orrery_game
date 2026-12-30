@@ -153,6 +153,11 @@ COPY docker/Caddyfile /etc/caddy/Caddyfile
 # And finally the game — the only artifact that survives from stage 2.
 COPY --from=export /src/build/web /srv
 
+# What arcade.thrasherop.dev shows with the game: its card, cover and the 3D box
+# it stands in. The arcade reads them out of this image; the game doesn't use
+# them. Named one by one, so that nothing else in the folder is published.
+COPY arcade/arcade.json arcade/cover.webp arcade/cabinet.glb arcade/cabinet.md /srv/
+
 # Documentation only: EXPOSE publishes nothing by itself. You pick the host port
 # at run time with `-p 8080:80`.
 EXPOSE 80
